@@ -58,7 +58,7 @@
   ],
   "clients": [
     {
-      "clientId": "http://localhost/api/auth/saml/metadata",
+      "clientId": "https://improved-waffle-xqqr9w5676j2pqgq-80.app.github.dev/api/auth/saml/metadata",
       "name": "Open GENAI SP",
       "description": "Open GENAI backend (SAML Service Provider)",
       "protocol": "saml",
@@ -66,8 +66,8 @@
       "fullScopeAllowed": true,
       "frontchannelLogout": true,
       "redirectUris": [
-        "http://localhost/api/auth/saml/acs",
-        "http://localhost/*"
+        "https://improved-waffle-xqqr9w5676j2pqgq-80.app.github.dev/api/auth/saml/acs",
+        "https://improved-waffle-xqqr9w5676j2pqgq-80.app.github.dev/*"
       ],
       "attributes": {
         "saml.assertion.signature": "true",
@@ -77,8 +77,8 @@
         "saml.authnstatement": "true",
         "saml.force.post.binding": "true",
         "saml_name_id_format": "email",
-        "saml_assertion_consumer_url_post": "http://localhost/api/auth/saml/acs",
-        "saml_single_logout_service_url_redirect": "http://localhost/api/auth/saml/sls",
+        "saml_assertion_consumer_url_post": "https://improved-waffle-xqqr9w5676j2pqgq-80.app.github.dev/api/auth/saml/acs",
+        "saml_single_logout_service_url_redirect": "https://improved-waffle-xqqr9w5676j2pqgq-80.app.github.dev/api/auth/saml/sls",
         "saml_signature_algorithm": "RSA_SHA256"
       },
       "protocolMappers": [

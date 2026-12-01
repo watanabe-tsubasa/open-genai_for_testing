@@ -529,6 +529,10 @@ export const modelMetadata: Record<string, ModelMetadata> = {
     flags: { ...MODEL_FEATURE.TEXT_DOC_IMAGE, ...MODEL_FEATURE.LIGHT },
     displayName: 'GPT-4o mini（OpenAI）',
   },
+  'gpt-6.2-astra': {
+    flags: MODEL_FEATURE.TEXT_DOC_IMAGE_REASONING,
+    displayName: 'GPT-6.2 Astra（OpenAI）',
+  },
   // Anthropic（OpenAI 互換エンドポイント）
   'claude-sonnet-4-6': {
     flags: MODEL_FEATURE.TEXT_DOC_IMAGE_REASONING,
